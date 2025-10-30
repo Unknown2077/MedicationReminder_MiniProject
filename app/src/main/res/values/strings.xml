@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Medication Reminder</string>
+    <string name="schedules">Jadwal</string>
+    <string name="history">Histori</string>
+    <string name="add_schedule">Tambah Jadwal</string>
+    <string name="edit_schedule">Edit Jadwal</string>
+    <string name="medication_name">Nama Obat</string>
+    <string name="time">Waktu</string>
+    <string name="repeat_days">Hari Pengulangan</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="mark_as_taken">Sudah Minum</string>
+    <string name="postpone">Tunda</string>
+    <string name="start_countdown">Mulai Countdown</string>
+</resources>
